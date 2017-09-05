@@ -11,9 +11,13 @@ Following are list of feature scheduled for now
 
 - Making UI better(v2)
   - Able to drag and drop task
-  - Signup and signin to your account
+  - Signup and signin to your account using Google account
+  - Popup modal view (like Google keep) to view and edit tasks
+  - Search bar implementation (like Jira), click to view in popup
 
 - Adding additional Features(v3)
   - Able to sync Google Calendar
+  - Integrate Jira (maybe only Current Sprint)
+  - Add filter
   - Able to add user
-  - set reminders and reminder emails
+  - set reminders and reminder emails (maybe directly to Google calendar)
