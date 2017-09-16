@@ -1,19 +1,23 @@
+//1,2,3,4 :: type
+// using doubly linked list
 // Functions will be reconstructed as prototype functions for optimization
+// Write code for importing from last data Structure
+// Check if callback is a function
 
 var object = {
-    contents:{},// using doubly linked list
+    contents:{},
     _head:null,
     _tail:null,
-    _type:null,//1,2,3,4
+    _type:null,
     init:function(type, import) {
     },
     _import:function(list){
-       // Write code for importing from last datastructure
+
     },
-    forEach:function(callBack) { // create a global function
-        //check if callback is a function
+    forEach:function(callBack) {
+        
     },
-    _next():function(current) { // create a global function
+    _next():function(current) {
 		
     },
     _getHead:function() {
